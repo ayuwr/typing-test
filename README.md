@@ -13,5 +13,5 @@ npx serve .
 ## Demo
 Check it out live on GitHub Pages.
 
-## License
-MIT
+## Contributing
+Feel free to open issues and PRs.
