@@ -10,5 +10,8 @@ Open `index.html` in your browser or serve with:
 npx serve .
 ```
 
+## Demo
+Check it out live on GitHub Pages.
+
 ## License
 MIT
